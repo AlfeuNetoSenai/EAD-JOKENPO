@@ -1,0 +1,14 @@
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\bin\Debug\net10.0\Jokenpo.cs.exe
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\bin\Debug\net10.0\Jokenpo.cs.deps.json
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\bin\Debug\net10.0\Jokenpo.cs.runtimeconfig.json
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\bin\Debug\net10.0\Jokenpo.cs.dll
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\bin\Debug\net10.0\Jokenpo.cs.pdb
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.AssemblyInfoInputs.cache
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.AssemblyInfo.cs
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.csproj.CoreCompileInputs.cache
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.dll
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\refint\Jokenpo.cs.dll
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.pdb
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\Jokenpo.cs.genruntimeconfig.cache
+C:\Users\alfeu\Desktop\SENAI\scripts\Jokenpo.cs\obj\Debug\net10.0\ref\Jokenpo.cs.dll
